@@ -12,6 +12,10 @@ def login():
 def order():
     return "Orders"
 
+@app.route('/alerts')
+def alerts():
+    return "Notifications"
+
 if __name__ == '__main__':
     app.run(debug=True)
 
